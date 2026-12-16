@@ -61,7 +61,7 @@ If privacy practices change, this page and the last-updated date above will be u
 
 ## This website
 
-This website is hosted on Cloudflare. When you visit this website, Cloudflare may process request information, such as your IP address, to operate and protect the site. This paragraph applies only to website visits and does not describe data processing within the Daymoss app.
+This website is hosted on Cloudflare. When you visit this website, Cloudflare may process request information, such as your IP address, to operate and protect the site. This paragraph applies only to website visits and does not describe data processing within the Daymoss app. The Daymoss legal and support pages do not embed analytics or advertising scripts. Website access records are separate from journal content in the app.
 
 ## Contact and developer details
 
