@@ -61,7 +61,7 @@ If privacy practices change, this page and the last-updated date above will be u
 
 ## This website
 
-This website is hosted on GitHub Pages. GitHub logs and stores visitors’ IP addresses for security purposes, whether or not visitors are signed in to GitHub. This website does not add analytics or advertising scripts. These website hosting records are separate from your Daymoss journal content stored on your device.
+This website is hosted on Cloudflare. When you visit this website, Cloudflare may process request information, such as your IP address, to operate and protect the site. This paragraph applies only to website visits and does not describe data processing within the Daymoss app.
 
 ## Contact and developer details
 
