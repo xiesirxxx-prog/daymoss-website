@@ -4,13 +4,13 @@ lang: zh
 title: 用户协议
 placeholder: false
 effective_date: "2026 年 11 月 4 日"
-updated_date: "2026 年 11 月 5 日"
+updated_date: "2026 年 12 月 24 日"
 contact_email: developer@yunostudio.cc
 ---
 
 ## 关于 Daymoss 与本协议
 
-本协议适用于 Daymoss 1.0 及相关支持服务。本协议中的“我们”和“开发者”指 Daymoss 的开发与运营者。
+本协议适用于 Daymoss 1.0 及相关支持服务。本协议中的“我们”和“开发者”指北京予诺未界科技有限公司，该公司负责开发与运营 Daymoss。
 
 首发面向中国大陆以外选定的英语市场。中文译文不表示已在中国大陆提供下载。
 

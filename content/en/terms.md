@@ -4,13 +4,13 @@ lang: en
 title: Terms of Use
 placeholder: false
 effective_date: "November 4, 2026"
-updated_date: "November 5, 2026"
+updated_date: "December 24, 2026"
 contact_email: developer@yunostudio.cc
 ---
 
 ## About Daymoss and these terms
 
-These terms apply to Daymoss 1.0 and related support services. In these terms, “we” and “the developer” refer to Daymoss’s developer and operator.
+These terms apply to Daymoss 1.0 and related support services. In these terms, “we” and “the developer” refer to Beijing Yuno Unbound Technology Co., Ltd., the developer and operator of Daymoss.
 
 The initial release is intended for selected English-speaking markets outside mainland China. The Chinese translation does not indicate availability in mainland China.
 

@@ -4,7 +4,7 @@ lang: zh
 title: 帮助与反馈
 placeholder: false
 effective_date: "2026 年 11 月 4 日"
-updated_date: "2026 年 11 月 5 日"
+updated_date: "2026 年 12 月 24 日"
 contact_email: developer@yunostudio.cc
 ---
 
@@ -12,7 +12,7 @@ contact_email: developer@yunostudio.cc
 
 如需帮助、反馈问题或咨询隐私事项，请发送邮件至 [developer@yunostudio.cc](mailto:developer@yunostudio.cc)。
 
-支持由 Daymoss 的开发与运营者提供，不保证固定回复时限。
+支持由 Daymoss 的开发与运营者北京予诺未界科技有限公司提供，不保证固定回复时限。
 
 ## 支持设备与可用地区
 

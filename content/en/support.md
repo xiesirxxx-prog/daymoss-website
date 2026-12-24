@@ -4,7 +4,7 @@ lang: en
 title: Support
 placeholder: false
 effective_date: "November 4, 2026"
-updated_date: "November 5, 2026"
+updated_date: "December 24, 2026"
 contact_email: developer@yunostudio.cc
 ---
 
@@ -12,7 +12,7 @@ contact_email: developer@yunostudio.cc
 
 For help, feedback, or privacy questions, email [developer@yunostudio.cc](mailto:developer@yunostudio.cc).
 
-Support is provided by Daymoss’s developer and operator; no fixed reply time is guaranteed.
+Support is provided by Beijing Yuno Unbound Technology Co., Ltd., the developer and operator of Daymoss. No fixed reply time is guaranteed.
 
 ## Supported devices and availability
 

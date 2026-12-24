@@ -4,13 +4,13 @@ lang: en
 title: Privacy Policy
 placeholder: false
 effective_date: "November 4, 2026"
-updated_date: "November 5, 2026"
+updated_date: "December 24, 2026"
 contact_email: developer@yunostudio.cc
 ---
 
 ## Scope
 
-This policy explains how Daymoss 1.0, this website, and related support services handle your information. In this policy, “we” and “the developer” refer to Daymoss’s developer and operator.
+This policy explains how Daymoss 1.0, this website, and related support services handle your information. In this policy, “we” and “the developer” refer to Beijing Yuno Unbound Technology Co., Ltd., the developer and operator of Daymoss.
 
 The initial release is intended for selected English-speaking markets outside mainland China. A Chinese translation is provided for convenience and does not indicate availability in mainland China.
 
@@ -65,7 +65,7 @@ This website is hosted on Cloudflare. When you visit this website, Cloudflare ma
 
 ## Contact and developer details
 
-Developer and operator: XIE YU.
+Developer and operator: Beijing Yuno Unbound Technology Co., Ltd.
 
 Privacy contact: [developer@yunostudio.cc](mailto:developer@yunostudio.cc).
 

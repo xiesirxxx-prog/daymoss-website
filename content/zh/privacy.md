@@ -4,13 +4,13 @@ lang: zh
 title: 隐私政策
 placeholder: false
 effective_date: "2026 年 11 月 4 日"
-updated_date: "2026 年 11 月 5 日"
+updated_date: "2026 年 12 月 24 日"
 contact_email: developer@yunostudio.cc
 ---
 
 ## 适用范围
 
-本政策说明 Daymoss 1.0、本网站及相关支持服务如何处理你的信息。本政策中的“我们”和“开发者”指 Daymoss 的开发与运营者。
+本政策说明 Daymoss 1.0、本网站及相关支持服务如何处理你的信息。本政策中的“我们”和“开发者”指北京予诺未界科技有限公司，该公司负责开发与运营 Daymoss。
 
 首发面向中国大陆以外选定的英语市场。中文译文旨在方便阅读，不表示已在中国大陆提供下载。
 
@@ -65,7 +65,7 @@ Daymoss 1.0 无账号或登录，无订阅或应用内购买，也不提供应�
 
 ## 联系方式与开发者信息
 
-开发与运营者：XIE YU。
+开发与运营者：北京予诺未界科技有限公司。
 
 隐私联系邮箱：[developer@yunostudio.cc](mailto:developer@yunostudio.cc)。
 
