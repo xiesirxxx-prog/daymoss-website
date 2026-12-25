@@ -4,7 +4,7 @@ lang: en
 title: Support
 placeholder: false
 effective_date: "November 4, 2026"
-updated_date: "December 24, 2026"
+updated_date: "December 25, 2026"
 contact_email: developer@yunostudio.cc
 ---
 
@@ -16,9 +16,17 @@ Support is provided by Beijing Yuno Unbound Technology Co., Ltd., the developer 
 
 ## Supported devices and availability
 
-Daymoss 1.0 supports iPhone and requires iOS 26.5 or later. The initial release is intended for selected English-speaking markets outside mainland China. A Chinese help page does not indicate mainland China availability. Check your local App Store listing for availability.
+Daymoss 1.2 supports iPhone and requires iOS 26.5 or later. Check your local App Store listing for availability.
 
-Version 1.0 does not require an account or sign-in and has no subscriptions or in-app purchases.
+Version 1.2 does not require an account or sign-in and has optional one-time in-app purchases and no subscriptions.
+
+## How can I restore purchases?
+
+Use the Apple Account you purchased with. Open the Sheep Collection purchase screen and tap Restore Purchases at the top right. This restores access but cannot recover lost journal entries.
+
+## How do I hide my entries?
+
+Touch and hold the widget on your Home Screen and remove it. Your journal stays in Daymoss.
 
 ## Where are my journals? Do they sync?
 
@@ -42,7 +50,7 @@ Apple’s on-demand fonts may require a download. Photo retrieval, backups, open
 
 ## How do I remove local data?
 
-Daymoss 1.0 cannot delete the last remaining journal inside the app. To remove the app’s local sandbox data, open iOS Settings, go to General, then iPhone Storage, select Daymoss, and choose **Delete App**. System labels may vary by language or iOS version.
+Daymoss 1.2 cannot delete the last remaining journal inside the app. To remove the app’s local sandbox data, open iOS Settings, go to General, then iPhone Storage, select Daymoss, and choose **Delete App**. System labels may vary by language or iOS version.
 
 Do this only after considering whether you need to preserve your journals. **Offload App** keeps documents and data. Removing an icon from the Home Screen alone does not delete the app’s stored data.
 

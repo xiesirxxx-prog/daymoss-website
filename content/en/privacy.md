@@ -4,21 +4,27 @@ lang: en
 title: Privacy Policy
 placeholder: false
 effective_date: "November 4, 2026"
-updated_date: "December 24, 2026"
+updated_date: "December 25, 2026"
 contact_email: developer@yunostudio.cc
 ---
 
 ## Scope
 
-This policy explains how Daymoss 1.0, this website, and related support services handle your information. In this policy, “we” and “the developer” refer to Beijing Yuno Unbound Technology Co., Ltd., the developer and operator of Daymoss.
-
-The initial release is intended for selected English-speaking markets outside mainland China. A Chinese translation is provided for convenience and does not indicate availability in mainland China.
+This policy explains how Daymoss 1.2, this website, and related support services handle your information. In this policy, “we” and “the developer” refer to Beijing Yuno Unbound Technology Co., Ltd., the developer and operator of Daymoss.
 
 ## Your journals stay in local app storage
 
 Daymoss stores journal text and re-encoded copies of images in its Application Support directory within the app’s local sandbox. It uses this content to save and display your journals. Daymoss does not upload this content to a developer-operated server, and the developer cannot remotely access your local journals through the app.
 
-Daymoss 1.0 has no account or sign-in, no subscriptions or in-app purchases, and no app-provided cloud sync. It contains no analytics, advertising, or third-party crash-reporting SDKs. It does not send journal content to advertising or analytics services.
+Daymoss 1.2 requires no account or sign-in. It offers optional one-time purchases. There are no subscriptions or Daymoss cloud sync services. It contains no analytics, advertising, or third-party crash-reporting SDKs. It does not send journal content to advertising or analytics services.
+
+## Purchases and restoration
+
+Starting with version 1.2, the Sheep Collection offers optional one-time purchases. There is no automatic renewal. Apple processes payments and refunds. Daymoss uses StoreKit on your device to verify product identifiers, transactions and revocation status to unlock content and restore purchases. We do not receive your payment card details through this process. Restoring purchases does not restore journal entries.
+
+## Home Screen widgets
+
+The app and its widget extension use a shared container on your device for journal identifiers, page previews and access status. Widgets can show text and photos from journals you create. Anyone who sees your screen may see those entries. Remove the widget from your Home Screen to stop displaying them. This does not delete your journal.
 
 ## Photos, camera, and motion
 
@@ -45,7 +51,7 @@ Correspondence is retained only as long as reasonably needed to handle the reque
 
 ## Retention, deletion, and your choices
 
-Local journal data remains on your device until removed through available app controls or by deleting the app, subject to backups and separate copies. Daymoss 1.0 does not allow the last remaining journal to be deleted inside the app.
+Local journal data remains on your device until removed through available app controls or by deleting the app, subject to backups and separate copies. Daymoss 1.2 does not allow the last remaining journal to be deleted inside the app.
 
 To remove Daymoss’s local sandbox data, use iOS Settings to **Delete App**. **Offload App** retains documents and data and is not equivalent. Deleting Daymoss does not delete original photos from Photos, support emails, or copies in historical device backups. Restoring a backup may restore app data. Manage backups separately through Apple’s or your computer’s backup settings. The developer has no server copy from which to recover your journals and does not guarantee that a device backup exists, contains all content, or can be restored successfully.
 
@@ -57,7 +63,7 @@ For personal information the developer holds through support, you may request ac
 
 Local data is subject to iOS sandbox protections and your device security. Protect your device and backups; no storage or transmission method can be guaranteed completely secure. This policy does not promise additional app-level encryption or a separate app lock.
 
-If privacy practices change, this page and the last-updated date above will be updated. If a change does not take effect on the effective date shown above, that different effective date will be stated. Where required, additional notice or consent will be provided before new processing begins. This policy describes version 1.0 and does not promise future account, sync, or subscription features.
+If privacy practices change, this page and the last-updated date above will be updated. If a change does not take effect on the effective date shown above, that different effective date will be stated. Where required, additional notice or consent will be provided before new processing begins. This policy describes version 1.2 and does not promise future account, sync, or subscription features.
 
 ## This website
 

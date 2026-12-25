@@ -25,8 +25,8 @@ CONFIRMED_EFFECTIVE_DATES = {
     "zh": "2026 年 11 月 4 日",
 }
 CONFIRMED_UPDATED_DATES = {
-    "en": "December 24, 2026",
-    "zh": "2026 年 12 月 24 日",
+    "en": "December 25, 2026",
+    "zh": "2026 年 12 月 25 日",
 }
 FACT_KEYS = ("effective_date", "updated_date", "contact_email")
 UNPUBLISHED_MARKERS = ("PRE-PUBLICATION", "发布前待确认")

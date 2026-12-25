@@ -4,15 +4,13 @@ lang: en
 title: Terms of Use
 placeholder: false
 effective_date: "November 4, 2026"
-updated_date: "December 24, 2026"
+updated_date: "December 25, 2026"
 contact_email: developer@yunostudio.cc
 ---
 
 ## About Daymoss and these terms
 
-These terms apply to Daymoss 1.0 and related support services. In these terms, “we” and “the developer” refer to Beijing Yuno Unbound Technology Co., Ltd., the developer and operator of Daymoss.
-
-The initial release is intended for selected English-speaking markets outside mainland China. The Chinese translation does not indicate availability in mainland China.
+These terms apply to Daymoss 1.2 and related support services. In these terms, “we” and “the developer” refer to Beijing Yuno Unbound Technology Co., Ltd., the developer and operator of Daymoss.
 
 ## App license and Apple’s terms
 
@@ -20,9 +18,17 @@ Your license to use the App Store version of Daymoss is governed by [Apple’s S
 
 App Store downloads and transactions are also subject to the applicable Apple terms. Nothing here limits rights or remedies that cannot lawfully be excluded, including applicable consumer guarantees. The privacy policy describes actual data practices; standard license wording does not mean Daymoss implements every type of data collection that an EULA may permit.
 
-## Version 1.0 and availability
+## Version 1.2 and availability
 
-Daymoss 1.0 has no sign-in or account, no subscriptions or in-app purchases, and no app-provided cloud sync. It contains no analytics, advertising, or third-party crash-reporting SDKs. Availability depends on the App Store storefront and compatible device. No future feature, platform, or market is promised by these terms.
+Daymoss 1.2 requires no account or sign-in. It offers optional one-time purchases. There are no subscriptions or Daymoss cloud sync services. It contains no analytics, advertising, or third-party crash-reporting SDKs. Availability depends on the App Store storefront and compatible device. No future feature, platform, or market is promised by these terms.
+
+## One-time purchases
+
+The Sheep Collection offers four individual journals and a full set as non-consumable purchases. Two valid purchases of different journals also unlock all four. The second journal costs its current local price. Past payments are not credited toward it. Check the price and currency on Apple’s confirmation screen.
+
+## Restoration and refunds
+
+With the Apple Account used for the purchase, choose Restore Purchases on the purchase screen. This restores access, not local journal entries. You can request a refund from Apple. If a transaction is revoked, access is determined by the remaining valid purchases. Your statutory rights are unaffected.
 
 ## Your content and use
 
@@ -32,7 +38,7 @@ The app processes your content locally to provide its journaling functions. It d
 
 ## Lawful use
 
-Daymoss 1.0 is a local journal. It does not publish journals to other people, and the developer cannot review or remotely delete them.
+Daymoss 1.2 is a local journal. It does not publish journals to other people, and the developer cannot review or remotely delete them.
 
 Use the app lawfully. Do not use it to create, store, or distribute child sexual abuse material, intimate imagery of another person without their consent, or other content that infringes someone’s rights or is prohibited by applicable law. Do not use it to threaten or harass another person, commit fraud, or distribute malware.
 
@@ -42,7 +48,7 @@ If you share content through another app or channel, you remain responsible for 
 
 Journal text and re-encoded image copies are stored in the local Application Support directory within the app sandbox. Re-encoding does not guarantee removal of all photo metadata. Apple’s device backups may include this data depending on your settings; this is not app-provided cloud sync.
 
-The last remaining journal cannot be deleted inside Daymoss 1.0. Using **Delete App** in iOS removes the app’s local sandbox data. **Offload App** retains documents and data. Deletion does not erase original photos, support correspondence, or copies in historical backups. Restoring a backup may bring app data back.
+The last remaining journal cannot be deleted inside Daymoss 1.2. Using **Delete App** in iOS removes the app’s local sandbox data. **Offload App** retains documents and data. Deletion does not erase original photos, support correspondence, or copies in historical backups. Restoring a backup may bring app data back.
 
 Before deleting the app, replacing a device, or restoring a device, consider how you will preserve any important content. The developer cannot recover your journals from a developer server and does not guarantee that a device backup exists, contains all content, or can be restored successfully. This does not exclude any non-waivable legal rights.
 
