@@ -320,6 +320,27 @@ def render_page(page: dict, pages: list) -> str:
 """
 
 
+def redemption_test(page):
+    if page["id"] != "support":
+        return ""
+    zh = page["lang"] == "zh"
+    heading = "测试 App Store 兑换" if zh else "Test App Store redemption"
+    note = "仅供已有套装兑换码的用户测试。请在苹果页面确认羊年四本套装免费后再兑换。" if zh else "For existing code holders. Confirm the four-journal set is free on Apple’s screen before redeeming."
+    label = "套装兑换码" if zh else "Offer code"
+    button = "前往 App Store 确认" if zh else "Continue to App Store"
+    return f"""
+      <details style="margin:20px 0;padding:16px;background:rgba(128,128,128,.08);border-radius:16px">
+        <summary style="cursor:pointer;font-weight:600">{heading}</summary>
+        <p style="font-size:14px;line-height:1.5">{note}</p>
+        <form method="get" action="https://apps.apple.com/redeem" target="_self" autocomplete="off" rel="noreferrer">
+          <input type="hidden" name="ctx" value="offercodes">
+          <input type="hidden" name="id" value="6831541118">
+          <input name="code" aria-label="{label}" placeholder="{label}" required pattern="[a-zA-Z0-9]+" maxlength="64" autocorrect="off" autocapitalize="off" spellcheck="false" style="box-sizing:border-box;width:100%;font-size:16px;padding:12px;border:1px solid #aaa;border-radius:10px">
+          <button type="submit" style="margin-top:10px;width:100%;font-size:16px;border:0;background:#151515;color:white;border-radius:10px;padding:13px">{button}</button>
+        </form>
+      </details>"""
+
+
 def render_embed_page(page: dict, pages: list) -> str:
     """In-app presentation of the same page. The native navigation bar supplies the visible title."""
     labels = FIELD_LABELS[page["lang"]]
@@ -359,7 +380,7 @@ def render_embed_page(page: dict, pages: list) -> str:
         <a href="{current}" aria-current="page">{current_label}</a>
         <a href="{counterpart}" lang="{FIELD_LABELS[other_lang]["html_lang"]}">{html.escape(labels["other_lang"])}</a>
       </nav>
-      {banner}
+      {banner}{redemption_test(page)}
       <dl class="facts">
         {facts}
       </dl>
