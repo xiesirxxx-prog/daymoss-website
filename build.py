@@ -320,12 +320,12 @@ def render_page(page: dict, pages: list) -> str:
 """
 
 
-def redemption_test(page):
+def journal_redemption(page):
     if page["id"] != "support":
         return ""
     zh = page["lang"] == "zh"
-    heading = "测试 App Store 兑换" if zh else "Test App Store redemption"
-    note = "仅供已有套装兑换码的用户测试。请在苹果页面确认羊年四本套装免费后再兑换。" if zh else "For existing code holders. Confirm the four-journal set is free on Apple’s screen before redeeming."
+    heading = "领取羊年限定手账" if zh else "Claim your Year of the Sheep journals"
+    note = "输入兑换码，前往 App Store 确认免费兑换。兑换成功后，回到 Daymoss 就能使用全套 4 本羊年限定手账。" if zh else "Enter your code and confirm the free offer in the App Store. Then return to Daymoss to use all four Year of the Sheep journals."
     label = "套装兑换码" if zh else "Offer code"
     button = "前往 App Store 确认" if zh else "Continue to App Store"
     return f"""
@@ -380,7 +380,7 @@ def render_embed_page(page: dict, pages: list) -> str:
         <a href="{current}" aria-current="page">{current_label}</a>
         <a href="{counterpart}" lang="{FIELD_LABELS[other_lang]["html_lang"]}">{html.escape(labels["other_lang"])}</a>
       </nav>
-      {banner}{redemption_test(page)}
+      {banner}{journal_redemption(page)}
       <dl class="facts">
         {facts}
       </dl>
